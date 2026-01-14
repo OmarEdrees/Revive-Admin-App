@@ -1,10 +1,13 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:revive_admin/core/utilies/colors/app_colors.dart';
 import 'package:revive_admin/core/utilies/extensions/app_extensions.dart';
 import 'package:revive_admin/core/utilies/styles/app_text_styles.dart';
+import 'package:revive_admin/features/language_switch.dart';
 import 'package:revive_admin/features/requests/view_models/cubit/get_all_requests_cubit.dart';
 import 'package:revive_admin/features/requests/views/widgets/requests_screen_body.dart';
+import 'package:revive_admin/generated/locale_keys.g.dart';
 
 class RequestsScreen extends StatelessWidget {
   const RequestsScreen({super.key});
@@ -19,7 +22,7 @@ class RequestsScreen extends StatelessWidget {
           appBar: AppBar(
             backgroundColor: AppColors.secondryColor,
             title: Text(
-              "Requests",
+              LocaleKeys.requests_Requests.tr(),
               style: AppTextStyles.title24WhiteW500,
             ),
             bottom: TabBar(
@@ -39,13 +42,14 @@ class RequestsScreen extends StatelessWidget {
               ),
               dividerHeight: 0,
               tabs: [
-                Tab(text: "Pending"),
-                Tab(text: "Accepted"),
-                Tab(text: "Rejected"),
+                Tab(text: LocaleKeys.requests_Pending.tr()),
+                Tab(text: LocaleKeys.requests_Accepted.tr()),
+                Tab(text: LocaleKeys.requests_Reject.tr()),
               ],
             ),
           ),
-          body: RequestsScreenBody(),
+          body: LanguageSwitch(),
+          //RequestsScreenBody(),
         ),
       ),
     );

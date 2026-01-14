@@ -1,0 +1,31 @@
+{
+  "Splash":{
+    "Revive":"Revive",
+    "changeLanguage":"EN"
+  },
+  "requests":{
+    "Requests":"Requests",
+    "Pending":"Pending",
+    "Accepted":"Accepted",
+    "SelectRequest":"Select Request Status",
+    "AssignTo":"Assign to Company",
+    "Reject":"Reject",
+    "CompanyName":"Company Name",
+    "SelectCompany":"Select Company",
+    "NoCompanies":"No Companies Available",
+    "Send":"Send",
+    "NoRequests":"No Requests Found"
+  },
+  "request_details":{
+    "CategoryName":"Category Name",
+    "ProductName":"Product Name",
+    "ProductQuantity":"Product Quantity",
+    "ProductPrice":"Product Price",
+    "UserName":"User Name",
+    "CompanyName":"Company Name",
+    "NotAssign":"Not Assign",
+    "CompanyRecive":"Company Recive Request",
+    "Yes":"Yes",
+    "No":"No"
+  }
+}

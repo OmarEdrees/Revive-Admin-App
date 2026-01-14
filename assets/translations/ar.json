@@ -1,0 +1,31 @@
+{
+  "Splash":{
+    "Revive":"إعادة التدوير",
+    "changeLanguage":"AR"
+  },
+  "requests": {
+    "Requests": "الطلبات",
+    "Pending": "قيد الانتظار",
+    "Accepted": "مقبول",
+    "SelectRequest": "اختر حالة الطلب",
+    "AssignTo": "تعيين لشركة",
+    "Reject": "رفض",
+    "CompanyName": "اسم الشركة",
+    "SelectCompany": "اختر الشركة",
+    "NoCompanies": "لا توجد شركات متاحة",
+    "Send": "إرسال",
+    "NoRequests": "لا توجد طلبات"
+},
+"request_details": {
+    "CategoryName": "اسم الفئة",
+    "ProductName": "اسم المنتج",
+    "ProductQuantity": "كمية المنتج",
+    "ProductPrice": "سعر المنتج",
+    "UserName": "اسم المستخدم",
+    "CompanyName": "اسم الشركة",
+    "NotAssign": "غير معين",
+    "CompanyRecive": "الشركة استلمت الطلب",
+    "Yes": "نعم",
+    "No": "لا"
+}
+}

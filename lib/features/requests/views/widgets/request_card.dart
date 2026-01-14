@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:revive_admin/core/app_route/route_names.dart';
@@ -11,6 +12,7 @@ import 'package:revive_admin/core/utilies/styles/app_text_styles.dart';
 import 'package:revive_admin/features/requests/models/request_model.dart';
 import 'package:revive_admin/features/requests/view_models/cubit/get_all_requests_cubit.dart';
 import 'package:revive_admin/features/requests/views/widgets/quantity_and_product_name.dart';
+import 'package:revive_admin/generated/locale_keys.g.dart';
 
 class RequestCard extends StatelessWidget {
   const RequestCard({
@@ -31,9 +33,9 @@ class RequestCard extends StatelessWidget {
       },
       onLongPress: () {
         customDialog(
-          message: "Select Request Status",
-          confirmText: "Assign to Company",
-          cancelText: "Reject",
+          message: LocaleKeys.requests_SelectRequest.tr(),
+          confirmText: LocaleKeys.requests_AssignTo.tr(),
+          cancelText: LocaleKeys.requests_Reject.tr(),
           onConfirm: () {
             context.popScreen();
             showModalBottomSheet(
@@ -57,7 +59,7 @@ class RequestCard extends StatelessWidget {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
-                            "Company Name",
+                            LocaleKeys.requests_CompanyName.tr(),
                             style: AppTextStyles.title20PrimaryColorW500,
                           ),
                           SizedBox(
@@ -66,7 +68,7 @@ class RequestCard extends StatelessWidget {
                           CustomDropDownButtonFormField(
                             userRoles: cubit
                                 .getCompaniesByName(requestModel.categoryName),
-                            hintText: "Select Company",
+                            hintText: LocaleKeys.requests_SelectCompany.tr(),
                             controller: cubit.companyController,
                           ),
                           Spacer(),
@@ -75,7 +77,7 @@ class RequestCard extends StatelessWidget {
                               .isEmpty)
                             Center(
                               child: Text(
-                                "No Companies Available",
+                                LocaleKeys.requests_NoCompanies.tr(),
                                 style: AppTextStyles.title20PrimaryColorW500,
                               ),
                             ),
@@ -86,7 +88,7 @@ class RequestCard extends StatelessWidget {
                             child: CustomElevatedButton(
                               width: context.width * 0.9,
                               height: context.height * 0.07,
-                              name: "Send",
+                              name: LocaleKeys.requests_Send.tr(),
                               onPressed: () {
                                 cubit.assignRequest(
                                     requestId: requestModel.id,
