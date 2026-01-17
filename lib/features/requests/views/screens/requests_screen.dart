@@ -21,6 +21,9 @@ class RequestsScreen extends StatelessWidget {
         child: Scaffold(
           appBar: AppBar(
             backgroundColor: AppColors.secondryColor,
+            actions: [
+              const LanguageSwitch(),
+            ],
             title: Text(
               LocaleKeys.requests_Requests.tr(),
               style: AppTextStyles.title24WhiteW500,
@@ -48,8 +51,7 @@ class RequestsScreen extends StatelessWidget {
               ],
             ),
           ),
-          body: LanguageSwitch(),
-          //RequestsScreenBody(),
+          body: RequestsScreenBody(),
         ),
       ),
     );
