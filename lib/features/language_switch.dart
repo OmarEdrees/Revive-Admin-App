@@ -14,17 +14,22 @@ class LanguageSwitch extends StatelessWidget {
       children: [
         Text(
           LocaleKeys.Splash_changeLanguage.tr(),
-          style: const TextStyle(fontSize: 16),
+          style: const TextStyle(
+              fontSize: 18, fontWeight: FontWeight.bold, color: Colors.white),
         ),
-        Switch(
-          value: isEnglish,
-          onChanged: (value) {
-            if (value) {
-              context.setLocale(const Locale('en'));
-            } else {
-              context.setLocale(const Locale('ar'));
-            }
-          },
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 5),
+          child: Switch(
+            activeColor: Colors.black,
+            value: isEnglish,
+            onChanged: (value) {
+              if (value) {
+                context.setLocale(const Locale('en'));
+              } else {
+                context.setLocale(const Locale('ar'));
+              }
+            },
+          ),
         ),
       ],
     );

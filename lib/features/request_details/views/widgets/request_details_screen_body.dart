@@ -16,6 +16,7 @@ class RequestDetailsScreenBody extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    print("222222222222222222222222222222222222${request.categoryName}");
     return SingleChildScrollView(
       child: Column(
         children: [
@@ -31,11 +32,11 @@ class RequestDetailsScreenBody extends StatelessWidget {
           ),
           RequestDetailsListTile(
             title: LocaleKeys.request_details_CategoryName.tr(),
-            value: request.categoryName,
+            value: request.categoryName.tr(),
           ),
           RequestDetailsListTile(
             title: LocaleKeys.request_details_ProductName.tr(),
-            value: request.productName,
+            value: request.productName.tr(),
           ),
           RequestDetailsListTile(
             title: LocaleKeys.request_details_ProductQuantity.tr(),

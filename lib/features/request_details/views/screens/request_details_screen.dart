@@ -1,5 +1,6 @@
 import 'dart:math';
 
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:revive_admin/core/utilies/colors/app_colors.dart';
 import 'package:revive_admin/core/utilies/extensions/app_extensions.dart';
@@ -18,7 +19,7 @@ class RequestDetailsScreen extends StatelessWidget {
       appBar: AppBar(
         foregroundColor: Colors.white,
         backgroundColor: AppColors.secondryColor,
-        title: Text(request.categoryName),
+        title: Text(request.categoryName.tr()),
       ),
       body: Padding(
         padding: EdgeInsets.symmetric(

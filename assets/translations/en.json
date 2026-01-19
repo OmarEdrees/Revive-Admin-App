@@ -27,5 +27,69 @@
     "CompanyRecive":"Company Recive Request",
     "Yes":"Yes",
     "No":"No"
+  },
+  "categoryProducts":{
+    "Plastic":{
+      "title":"Plastic",
+      "Chair":"Chair",
+      "Toy":"Toy",
+      "CleaningTools":"Cleaning Tools",
+      "Cooler":"Cooler",
+      "FoodContainers":"Food Containers",
+      "Other":"Other"
+    },
+    "EWaste": {
+    "title": "E-Waste",
+    "RemoteControls": "Remote Controls",
+    "Televisions": "Televisions",
+    "ChargersCables": "Chargers & Cables",
+    "KeyboardsMice": "Keyboards & Mice",
+    "Headphones": "Headphones",
+    "Other": "Other"
+  },
+  "Glass": {
+    "title": "Glass",
+    "WineBottles": "Wine Bottles",
+    "Jar": "Jar",
+    "DrinkingGlass": "Drinking Glass",
+    "BrokenGlass": "Broken Glass",
+    "PlateBowl": "Plate & Bowl",
+    "Other": "Other"
+  },
+  "Metal": {
+    "title": "Metal",
+    "TinCanLid": "Tin Can Lid",
+    "Saucepan": "Saucepan",
+    "AluminumFoil": "Aluminum Foil",
+    "Wrench": "Wrench",
+    "Screm": "Screm",
+    "Can": "Can",
+    "Other": "Other"
+  },
+  "Paper": {
+    "title": "Paper",
+    "Notebooks": "Notebooks",
+    "TakeoutContainer": "Takeout Container",
+    "Newspaper": "Newspaper",
+    "OfficePaper": "Office Paper",
+    "PaperBag": "Paper Bag",
+    "Other": "Other"
+  },
+  "Cardboard": {
+    "title": "Cardboard",
+    "CoffeeCup": "Coffee Cup",
+    "CardboardSheet": "Cardboard Sheet",
+    "CardboardTube": "Cardboard Tube",
+    "CardboardBox": "Cardboard Box",
+    "Other": "Other"
+  },
+  "dialog":{
+    "Success":"Success",
+    "successMessage":"Sign out successfully",
+    "Failed":"Failed",
+    "SignOut":"Sign out",
+    "SignOutMessage":"Are you sure you want to sign out",
+    "title":"Revive Categories"
+  }
   }
 }

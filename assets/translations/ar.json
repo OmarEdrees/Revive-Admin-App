@@ -27,5 +27,69 @@
     "CompanyRecive": "الشركة استلمت الطلب",
     "Yes": "نعم",
     "No": "لا"
+},
+  "categoryProducts":{  
+  "Plastic": {
+    "title": "بلاستيك",
+    "Chair": "كرسي",
+    "Toy": "لعبة",
+    "CleaningTools": "أدوات تنظيف",
+    "Cooler": "كولر / حافظة مياه",
+    "FoodContainers": "حافظات طعام",
+    "Other": "أخرى"
+  },
+  "EWaste": {
+    "title": "نفايات إلكترونية",
+    "RemoteControls": "أجهزة تحكم عن بعد",
+    "Televisions": "تلفزيونات",
+    "ChargersCables": "شواحن وكابلات",
+    "KeyboardsMice": "لوحات مفاتيح وفأرة",
+    "Headphones": "سماعات",
+    "Other": "أخرى"
+  },
+  "Glass": {
+    "title": "زجاج",
+    "WineBottles": "زجاجات",
+    "Jar": "برطمان",
+    "DrinkingGlass": "أكواب زجاجية",
+    "BrokenGlass": "زجاج مكسور",
+    "PlateBowl": "أطباق وعاء",
+    "Other": "أخرى"
+  },
+  "Metal": {
+    "title": "معادن",
+    "TinCanLid": "غطاء علبة صفيح",
+    "Saucepan": "قدر طهي",
+    "AluminumFoil": "ورق ألومنيوم",
+    "Wrench": "مفتاح ربط",
+    "Screm": "برغي / مسمار",
+    "Can": "علبة معدنية (كانز)",
+    "Other": "أخرى"
+  },
+  "Paper": {
+    "title": "ورق",
+    "Notebooks": "دفاتر",
+    "TakeoutContainer": "عبوات طعام سفري",
+    "Newspaper": "جرائد",
+    "OfficePaper": "ورق مكتب",
+    "PaperBag": "حقيبة ورقية",
+    "Other": "أخرى"
+  },
+  "Cardboard": {
+    "title": "كرتون",
+    "CoffeeCup": "كوب قهوة",
+    "CardboardSheet": "ألواح كرتون",
+    "CardboardTube": "أنابيب كرتونية",
+    "CardboardBox": "صندوق كرتون",
+    "Other": "أخرى"
+  },
+  "dialog": {
+    "Success": "تم بنجاح",
+    "successMessage": "تم تسجيل الخروج بنجاح",
+    "Failed": "فشل",
+    "SignOut": "تسجيل الخروج",
+    "SignOutMessage": "هل أنت متأكد أنك تريد تسجيل الخروج؟",
+    "title":"إعادة تدوير الفئات"
+}
 }
 }
